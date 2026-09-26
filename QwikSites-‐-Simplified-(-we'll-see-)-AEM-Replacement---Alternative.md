@@ -31,4 +31,6 @@ Thankfully we've got open source Apache Sling - that is AEM 'light' and we can w
 - Implement packaging interface, repository browser and editor
 - Groovy Console is a must I think
 
+# Simplified Architecture diagram
+
  
