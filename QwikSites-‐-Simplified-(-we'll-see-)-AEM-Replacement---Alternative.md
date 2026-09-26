@@ -24,6 +24,7 @@ Thankfully we've got open source Apache Sling - that is AEM 'light' and we can w
 - Drop less used features e.g. projects, blueprints
 - Sites module with MSM, I18n OOTB, Components, Pages etc.
 - Drop dynamic templates - its a bad direction - figure out some kind of way of having content policies remain as part of code
+- modern replacement for Coral UI - CoralUI is closed source but I will try to find some alternatives
 - Simplified DAM, separate application, REST accessed, mixed Folder/JCR based, metadata - JCR, binary - Files, Renditions without workflows, globally configured, browser, GUI, property editor, property profiles, maybe ClamAV support, binaries shared using shared folder
 - Stick to Author - nPublish model, implement replication, reverse replication ( that should be avoided but still possible where needed )
 - Figure out dispatcher replacement - I think mod_proxy should be sufficient, figure out cache invalidation mechanism apart from TTL
